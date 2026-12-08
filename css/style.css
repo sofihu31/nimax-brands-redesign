@@ -73,7 +73,7 @@ a {
 
 .hero {
     position: relative;
-    min-height: 680px;
+    min-height: calc(100vh - 90px);
     padding: 100px 7% 90px;
     display: flex;
     align-items: center;
@@ -288,4 +288,156 @@ a {
     font-size: 16px;
     line-height: 1.6;
     max-width: 280px;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: #242B29;
+    color: #F3F0E9;
+    padding: 130px 7%;
+}
+
+/* Heading */
+
+.about-label {
+    color: #A6B5A3;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+.about-heading h2 {
+    color: #F3F0E9;
+    font-size: clamp(52px, 7vw, 100px);
+    letter-spacing: -4px;
+    line-height: 1;
+    margin: 0;
+}
+
+.about-heading h2 span {
+    color: #A6B5A3;
+}
+
+/* Intro */
+
+.about-intro {
+    max-width: 650px;
+    margin: 65px 0 0 auto;
+}
+
+.about-description {
+    font-size: 22px;
+    line-height: 1.6;
+    color: #E5E5DC;
+}
+
+/* Values */
+
+.about-values {
+    margin-top: 110px;
+}
+
+.about-value {
+    display: grid;
+    grid-template-columns: 12% 30% 1fr;
+    align-items: baseline;
+    gap: 20px;
+    padding: 25px 0;
+    border-top: 1px solid rgba(166, 181, 163, 0.55);
+}
+
+.about-number {
+    color: #A6B5A3;
+    font-size: 14px;
+}
+
+.about-value h3 {
+    color: #F3F0E9;
+    font-size: 27px;
+    margin: 0;
+}
+
+.about-value p {
+    color: #B9C0B8;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .about {
+        padding: 90px 7%;
+    }
+
+   .about-heading h2 {
+    font-size: clamp(42px, 10vw, 60px);
+    letter-spacing: -2px;
+}
+
+    .about-intro {
+        margin-top: 45px;
+    }
+
+    .about-values {
+        margin-top: 70px;
+    }
+
+    .about-value {
+        grid-template-columns: 15% 1fr;
+        gap: 12px;
+    }
+
+    .about-value p {
+        grid-column: 2;
+    }
+}
+/* CONTACT SECTION */
+
+.contact {
+    padding: 130px 7%;
+    background-color: #F3F0E9;
+}
+
+.contact h2 {
+    max-width: 850px;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-bottom: 35px;
+}
+
+.contact p {
+    font-size: 19px;
+    color: #626963;
+    margin-bottom: 30px;
+}
+
+.contact a {
+    display: inline-block;
+    padding: 16px 25px;
+    background-color: #526F5D;
+    color: #F3F0E9;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.contact a:hover {
+    background-color: #242B29;
+}
+/* MOBILE CONTACT */
+
+@media (max-width: 768px) {
+    .contact {
+        padding: 80px 6%;
+    }
+
+    .contact h2 {
+        font-size: clamp(36px, 9vw, 48px);
+        letter-spacing: -2px;
+    }
 }
