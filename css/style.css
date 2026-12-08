@@ -1,5 +1,7 @@
 
-/* GENERAL SETTINGS */
+/* =========================================
+   GENERAL SETTINGS
+========================================= */
 
 * {
     margin: 0;
@@ -22,7 +24,10 @@ a {
     color: inherit;
 }
 
-/* HEADER */
+
+/* =========================================
+   HEADER
+========================================= */
 
 .header {
     width: 100%;
@@ -30,7 +35,6 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -38,7 +42,7 @@ a {
 }
 
 .logo {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 800;
     letter-spacing: 0.5px;
 }
@@ -66,15 +70,14 @@ a {
     padding-bottom: 5px;
 }
 
-/* HERO SECTION */
+.menu-toggle {
+    display: none;
+}
 
 
-
-/* HERO SECTION */
-
-
-/* EDITORIAL HERO */
-
+/* =========================================
+   HERO SECTION
+========================================= */
 
 .hero {
     position: relative;
@@ -91,6 +94,13 @@ a {
     max-width: 900px;
 }
 
+.hero-label {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
 .hero h1 {
     font-size: clamp(52px, 7vw, 96px);
     line-height: 0.98;
@@ -100,9 +110,10 @@ a {
 }
 
 .hero-description {
-    font-size: 16px;
-    line-height: 1.7;
-    max-width: 420px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.6;
+    max-width: 480px;
     margin-bottom: 30px;
 }
 
@@ -124,7 +135,9 @@ a {
 }
 
 
-/* CONTENT SECTIONS */
+/* =========================================
+   CONTENT SECTIONS
+========================================= */
 
 .services,
 .projects,
@@ -143,61 +156,15 @@ a {
     font-size: 42px;
     letter-spacing: -2px;
 }
+
 .projects h2 {
     margin-bottom: 50px;
 }
-/* FOOTER */
-
-.footer {
-    padding: 30px 7%;
-    background-color: #242B29;
-    color: #F3F0E9;
-    font-size: 10px;
-    letter-spacing: 1px;
-}
-
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 768px) {
-
-    .header {
-        padding: 25px 6%;
-    }
-
-    .navigation {
-        display: none;
-    }
-
-    
-.hero {
-    min-height: 650px;
-    padding: 70px 6%;
-    align-items: flex-start;
-}
-
-.hero h1 {
-    font-size: clamp(34px, 9vw, 42px);
-    line-height: 0.98;
-    letter-spacing: -2px;
-}
-
-.hero-image {
-    width: 90%;
-    height: 250px;
-    right: 0;
-    bottom: 20px;
-}
 
 
-    .services,
-    .projects,
-    .approach,
-    .about,
-    .contact {
-        padding: 70px 6%;
-    }
-}
-/* SERVICES */
+/* =========================================
+   SERVICES
+========================================= */
 
 .service-card {
     height: 100%;
@@ -224,22 +191,11 @@ a {
     max-width: 300px;
     color: #626963;
 }
-/* HERO TYPOGRAPHY */
 
-.hero-label {
-    font-size: 17px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 18px;
-}
 
-.hero-description {
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1.6;
-    max-width: 480px;
-}
-/* Project images */
+/* =========================================
+   PROJECTS
+========================================= */
 
 .project-image {
     width: 100%;
@@ -252,59 +208,68 @@ a {
     height: 100%;
     object-fit: cover;
     display: block;
-}
-.project-image img {
     transition: transform 0.5s ease;
 }
 
 .project-card:hover .project-image img {
     transform: scale(1.04);
 }
+
 .project-info {
     padding-top: 12px;
 }
-/* APPROACH SECTION */
+
+
+/* =========================================
+   APPROACH SECTION
+========================================= */
+
+.approach {
+    padding: 140px 7%;
+}
 
 .approach h2 {
-    margin-bottom: 55px;
+    font-size: 52px;
+    letter-spacing: -2.5px;
+    margin-bottom: 85px;
 }
 
 .approach-item {
     border-top: 1px solid #A6B5A3;
-    padding-top: 22px;
-    min-height: 190px;
+    padding-top: 28px;
+    min-height: 250px;
 }
 
 .approach-item span {
     display: block;
     color: #849982;
-    font-size: 14px;
-    margin-bottom: 24px;
+    font-size: 15px;
+    margin-bottom: 32px;
 }
 
 .approach-item h3 {
-    font-size: 25px;
-    margin-bottom: 14px;
-    letter-spacing: -1px;
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: -1.2px;
 }
 
 .approach-item p {
     color: #626B65;
-    font-size: 16px;
-    line-height: 1.6;
-    max-width: 280px;
+    font-size: 18px;
+    line-height: 1.65;
+    max-width: 310px;
 }
 
 
-/* ABOUT SECTION */
+/* =========================================
+   ABOUT SECTION
+========================================= */
 
 .about {
     background-color: #242B29;
     color: #F3F0E9;
     padding: 130px 7%;
 }
-
-/* Heading */
 
 .about-label {
     color: #A6B5A3;
@@ -325,8 +290,6 @@ a {
     color: #A6B5A3;
 }
 
-/* Intro */
-
 .about-intro {
     max-width: 650px;
     margin: 65px 0 0 auto;
@@ -337,8 +300,6 @@ a {
     line-height: 1.6;
     color: #E5E5DC;
 }
-
-/* Values */
 
 .about-values {
     margin-top: 110px;
@@ -371,36 +332,10 @@ a {
     margin: 0;
 }
 
-/* Responsive */
 
-@media (max-width: 768px) {
-    .about {
-        padding: 90px 7%;
-    }
-
-   .about-heading h2 {
-    font-size: clamp(42px, 10vw, 60px);
-    letter-spacing: -2px;
-}
-
-    .about-intro {
-        margin-top: 45px;
-    }
-
-    .about-values {
-        margin-top: 70px;
-    }
-
-    .about-value {
-        grid-template-columns: 15% 1fr;
-        gap: 12px;
-    }
-
-    .about-value p {
-        grid-column: 2;
-    }
-}
-/* CONTACT SECTION */
+/* =========================================
+   CONTACT SECTION
+========================================= */
 
 .contact {
     padding: 130px 7%;
@@ -434,86 +369,62 @@ a {
 .contact a:hover {
     background-color: #242B29;
 }
-/* MOBILE CONTACT */
 
-@media (max-width: 768px) {
-    .contact {
-        padding: 80px 6%;
-    }
 
-    .contact h2 {
-        font-size: clamp(36px, 9vw, 48px);
-        letter-spacing: -2px;
-    }
-}
-/* BACK TO TOP BUTTON */
-
-.back-to-top {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-
-    width: 50px;
-    height: 50px;
-
-    background-color: #526F5D;
-    color: #F3F0E9;
-
-    border: none;
-    font-size: 24px;
-    cursor: pointer;
-
-    display: none;
-    z-index: 999;
-    transition: background-color 0.3s ease;
-}
-
-.back-to-top:hover {
-    background-color: #242B29;
-}
-/* CONTACT FORM */
+/* =========================================
+   CONTACT FORM
+========================================= */
 
 .contact-form {
-    max-width: 650px;
-    margin-top: 55px;
+    max-width: 700px;
+    margin-top: 45px;
+    padding: 25px 30px;
+    background-color: #EAE9E1;
+    border: 1px solid #D9D7CF;
 }
 
 .form-group {
     display: flex;
     flex-direction: column;
-    margin-bottom: 28px;
+    margin-bottom: 15px;
 }
 
-.form-group label {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 12px;
+.contact-form label {
+    display: block;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 6px;
 }
 
-.form-group input,
-.form-group textarea {
+.contact-form input,
+.contact-form textarea {
     width: 100%;
-    padding: 18px 0;
+    padding: 7px 0 10px;
     border: none;
     border-bottom: 1px solid #A6B5A3;
     background: transparent;
     color: #242B29;
     font-family: inherit;
-    font-size: 21px;
+    font-size: 17px;
+    font-weight: 400;
     outline: none;
 }
 
-.form-group input:focus,
-.form-group textarea:focus {
+.contact-form input:focus,
+.contact-form textarea:focus {
     border-bottom: 2px solid #526F5D;
 }
 
-.form-group textarea {
+.contact-form textarea {
+    height: 75px;
+    min-height: 75px;
+    padding: 7px 0;
     resize: vertical;
 }
 
 .contact-form button {
-    padding: 20px 30px;
+    padding: 14px 24px;
+    margin-top: 5px;
     background-color: #526F5D;
     color: #F3F0E9;
     border: none;
@@ -531,76 +442,335 @@ a {
     margin-top: 20px;
     font-size: 16px;
 }
-.contact-form {
-    max-width: 700px;
-    margin-top: 45px;
-    padding: 25px 30px;
-    background-color: #EAE9E1;
-    border: 1px solid #D9D7CF;
-}
-/* CONTACT FORM SPACING */
 
-.form-group {
-    margin-bottom: 15px;
-}
 
-.contact-form label {
-    margin-bottom: 8px;
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    padding: 30px 7%;
+    background-color: #242B29;
+    color: #F3F0E9;
+    font-size: 10px;
+    letter-spacing: 1px;
 }
 
-.contact-form textarea {
-    min-height: 65px;
-    height: 65px;
+
+/* =========================================
+   BACK TO TOP BUTTON
+========================================= */
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #526F5D;
+    color: #F3F0E9;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: background-color 0.3s ease;
 }
 
-.contact-form button {
-    margin-top: 5px;
+.back-to-top:hover {
+    background-color: #242B29;
 }
-/* Form labels */
-.contact-form label {
-    display: block;
-    font-size: 19px;
-    font-weight: 700;
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    .header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 12px 6%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 7%;
+        background-color: #DCE5D8;
+        flex-direction: column;
+        gap: 20px;
+        z-index: 1000;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 22px;
+        color: #242B29;
+        cursor: pointer;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        position: relative;
+        min-height: 520px;
+        padding: 45px 6% 35px;
+        display: block;
+        overflow: hidden;
+    }
+
+    .hero-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        z-index: 1;
+        opacity: 0.6;
+        mix-blend-mode: multiply;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 100%;
+    }
+
+    .hero-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        white-space: nowrap;
+        margin-bottom: 22px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 42px);
+        line-height: 0.98;
+        letter-spacing: -2px;
+        margin-bottom: 20px;
+    }
+
+    .hero-description {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+    max-width: 320px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+    .hero-button {
+        display: inline-block;
+        margin-top: 0;
+    }
+
+
+    /* CONTENT SECTIONS */
+
+    .services,
+    .projects,
+    .approach,
+    .about,
+    .contact {
+        padding: 70px 6%;
+    }
+
+
+    /* SERVICES */
+
+    .services h2 {
+        font-size: 38px;
+        letter-spacing: -1.5px;
+        margin-bottom: 30px;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        padding: 55px 6%;
+    }
+
+    .about-heading h2 {
+        font-size: clamp(42px, 10vw, 60px);
+        letter-spacing: -2px;
+    }
+
+    .about-intro {
+        margin-top: 45px;
+    }
+
+    .about-values {
+        margin-top: 70px;
+    }
+
+    .about-value {
+        grid-template-columns: 15% 1fr;
+        gap: 12px;
+    }
+
+    .about-value p {
+        grid-column: 2;
+    }
+
+
+    /* CONTACT */
+
+    .contact {
+        padding: 100px 6% 70px;
+    }
+
+    .contact h2 {
+        font-size: 34px;
+        line-height: 1.05;
+        letter-spacing: -1.5px;
+    }
+
+
+    /* CONTACT FORM */
+
+    .contact-form {
+        width: 100%;
+        max-width: 100%;
+        padding: 14px 16px;
+        margin-top: 20px;
+    }
+
+    .contact-form .form-group {
+        margin-bottom: 10px;
+    }
+
+    .contact-form label {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 13px;
+    }
+
+    .contact-form input {
+        padding: 4px 0;
+    }
+
+    .contact-form textarea {
+        height: 45px;
+        min-height: 45px;
+        padding: 4px 0;
+    }
+
+    .contact-form button {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+
+
+    /* BACK TO TOP */
+
+    .back-to-top {
+        width: 32px;
+        height: 32px;
+        right: 12px;
+        bottom: 12px;
+        font-size: 16px;
+    }
+}
+@media (max-width: 768px) {
+    .about-description {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+/* MOBILE PROJECTS TYPOGRAPHY AND SPACING */
+
+@media (max-width: 768px) {
+
+    .project-info {
+        padding-top: 18px;
+        padding-bottom: 35px;
+    }
+
+    .project-info p:first-child {
+        font-size: 12px;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+        color: #526F5D;
+    }
+
+    .project-info h3 {
+        font-size: 28px;
+        line-height: 1.1;
+        letter-spacing: -1px;
+        margin-bottom: 12px;
+    }
+
+    .project-info p:last-child {
+        font-size: 16px;
+        line-height: 1.5;
+        max-width: 320px;
+    }
+
+    .project-card {
+        margin-bottom: 25px;
+    }
+}
+/* APPROACH MOBILE */
+
+.approach {
+    padding: 75px 6%;
+}
+
+.approach h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.approach-item {
+    min-height: auto;
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+.approach-item span {
+    margin-bottom: 18px;
+}
+
+.approach-item h3 {
+    font-size: 26px;
     margin-bottom: 12px;
 }
 
-/* Input placeholders */
-.contact-form input,
-.contact-form textarea {
-    font-size: 17px;
-    font-weight: 400;
-}
-
-/* Spacing between fields */
-.contact-form .form-group {
-    margin-bottom: 25px;
-}
-/* Make contact form more compact */
-.contact-form {
-    padding: 25px 30px;
-}
-
-.contact-form .form-group {
-    margin-bottom: 15px;
-}
-
-.contact-form label {
-    margin-bottom: 6px;
-    font-size: 19px;
-}
-
-.contact-form input {
-    padding: 7px 0 10px;
-}
-
-.contact-form textarea {
-    height: 75px;
-    min-height: 75px;
-    padding: 7px 0;
-}
-
-.contact-form button {
-    padding: 14px 24px;
-    font-size: 15px;
-    margin-top: 5px;
+.approach-item p {
+    font-size: 16px;
+    line-height: 1.6;
 }

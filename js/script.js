@@ -16,3 +16,44 @@ backToTop.addEventListener("click", function () {
         behavior: "smooth"
     });
 });
+// CONTACT FORM
+
+const contactForm = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
+
+contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    formMessage.textContent = "Thank you! Your message has been received.";
+
+    contactForm.reset();
+});
+
+// MOBILE MENU
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNavigation = document.getElementById("mainNavigation");
+
+menuToggle.addEventListener("click", function () {
+    mainNavigation.classList.toggle("active");
+
+    if (mainNavigation.classList.contains("active")) {
+        menuToggle.textContent = "×";
+        menuToggle.setAttribute("aria-expanded", "true");
+    } else {
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+    }
+});
+
+// CLOSE MENU AFTER CLICKING A LINK
+
+const navigationLinks = mainNavigation.querySelectorAll("a");
+
+navigationLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+        mainNavigation.classList.remove("active");
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
+});
