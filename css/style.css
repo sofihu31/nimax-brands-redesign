@@ -258,3 +258,34 @@ a {
 .project-info {
     padding-top: 12px;
 }
+/* APPROACH SECTION */
+
+.approach h2 {
+    margin-bottom: 55px;
+}
+
+.approach-item {
+    border-top: 1px solid #A6B5A3;
+    padding-top: 22px;
+    min-height: 190px;
+}
+
+.approach-item span {
+    display: block;
+    color: #849982;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.approach-item h3 {
+    font-size: 25px;
+    margin-bottom: 14px;
+    letter-spacing: -1px;
+}
+
+.approach-item p {
+    color: #626B65;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 280px;
+}
