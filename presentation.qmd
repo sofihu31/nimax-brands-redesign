@@ -1,0 +1,171 @@
+
+---
+title: "Nimax Brands"
+subtitle: "BRANDING AGENCY CONCEPT"
+author: "Sofiia Khutieva"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    progress: true
+    transition: fade
+    width: 1280
+    height: 720
+---
+
+## 01 — Project overview
+
+### Nimax Brands
+
+Nimax Brands is a conceptual website for a branding agency, developed as a Web Communication exam project at the University of Milan.
+
+The idea for this project came from my own professional experience: I worked at Nimax for several years, which gave me an insight into the agency's work and inspired me to create my own digital presentation of the brand.
+
+This project allowed me to combine my previous experience with the web development skills I have been learning during this course.
+---
+
+## 02 — Project objectives
+
+The main objectives were to:
+
+- Create a modern and professional agency website.
+- Present the agency's services and selected projects.
+- Develop a clear and consistent visual identity.
+- Provide an intuitive user experience.
+- Make the website accessible across desktop and mobile devices.
+
+---
+
+## 03 — Design concept
+
+### Visual identity
+
+The website uses a minimalist design with a warm, natural colour palette.
+
+- Beige backgrounds create a calm visual environment.
+- Dark charcoal provides contrast and readability.
+- Muted green adds a distinctive visual accent.
+- Large typography creates a strong visual hierarchy.
+- Generous spacing makes the content easier to navigate.
+
+---
+
+## 04 — Website structure
+
+The website is organised into several sections:
+
+1. **Hero** — introduces the agency and its positioning.
+2. **About** — presents the agency's values.
+3. **Services** — explains the main areas of expertise.
+4. **Projects** — showcases selected branding projects.
+5. **Approach** — describes the working process.
+6. **Contact** — allows visitors to send a message.
+
+---
+
+## 05 — Technologies
+
+The project was developed using:
+
+- **HTML5** — semantic structure and website content.
+- **CSS3** — layout, styling, typography and responsive design.
+- **JavaScript** — interactive website elements.
+- **Bootstrap 5.3.8** — responsive grid system and layout utilities.
+- **GitHub** — version control and project repository.
+- **GitHub Pages** — website publishing and hosting.
+
+---
+
+## 06 — Responsive design
+
+The website was designed for both desktop and mobile screens.
+
+Responsive techniques include:
+
+- CSS media queries.
+- Flexible layouts.
+- Bootstrap grid classes.
+- Adjusted typography and spacing.
+- Mobile navigation menu.
+- Adapted project carousel controls.
+
+The goal was to maintain readability and usability across different screen sizes.
+
+---
+
+## 07 — JavaScript functionality
+
+JavaScript was used to introduce interactive elements:
+
+- **Mobile menu:** opens and closes the navigation menu.
+- **Back to Top:** smoothly returns the visitor to the top of the page.
+- **Contact form:** validates required fields and displays a confirmation message.
+- **Project carousel:** allows visitors to browse selected projects.
+
+The contact form is a front-end demonstration and does not send messages to a real server.
+
+---
+
+## 08 — Development process
+
+The project was developed through several stages:
+
+1. Planning the website structure.
+2. Creating the HTML layout.
+3. Developing the visual design with CSS.
+4. Integrating Bootstrap.
+5. Adding JavaScript functionality.
+6. Adapting the website for mobile devices.
+7. Testing the HTML and CSS with W3C validators.
+8. Publishing the project through GitHub Pages.
+
+---
+
+## 09 — Future development
+
+Possible improvements include:
+
+- Adding a real contact form connected to a backend service.
+- Improving search engine optimisation (SEO).
+- Adding a cookie consent mechanism if analytics or other non-essential cookies are introduced.
+- Developing dedicated pages for individual projects.
+- Connecting social media platforms such as Instagram and LinkedIn.
+- Adding analytics to understand visitor behaviour.
+
+---
+
+## 10 — Lessons learnt & AI acknowledgement
+
+### Lessons learnt
+
+This project helped me develop practical skills in:
+
+- HTML and CSS structure.
+- Responsive web design.
+- JavaScript fundamentals.
+- Bootstrap and GitHub workflows.
+- Website testing and deployment.
+
+### AI acknowledgement
+
+OpenAI ChatGPT was used as a learning and productivity assistant during development.
+
+It helped with:
+- Explaining HTML, CSS and JavaScript concepts.
+- Brainstorming design and content ideas.
+- Providing guidance on website structure and functionality.
+- Discussing responsive design principles.
+- Proofreading documentation.
+
+## 11 — Final thoughts
+
+### From concept to digital experience
+
+Nimax Brands started as an idea for a creative agency and became an opportunity to put web development concepts into practice.
+
+Throughout this project, I explored how design, content and technology come together to create a clear and engaging digital experience.
+
+**This project was not only about building a website, but also about learning how to bring an idea to life through web technologies.**
+
+Thank you!
+
