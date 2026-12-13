@@ -75,8 +75,8 @@ a {
 
 .hero {
     position: relative;
-    min-height: calc(100vh - 90px);
-    padding: 100px 7% 90px;
+    min-height: 620px;
+    padding: 80px 7%;
     display: flex;
     align-items: center;
     overflow: hidden;
