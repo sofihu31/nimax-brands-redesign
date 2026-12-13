@@ -910,13 +910,13 @@ a {
         margin: 0;
     }
 }
-/* mobile carousel controls position */
+/* mobile carousel layout */
 
 @media (max-width: 768px) {
 
     .project-carousel {
-        display: flex;
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
     }
 
     .project-slide.active,
@@ -925,18 +925,25 @@ a {
     }
 
     .project-image {
-        order: 1;
+        grid-row: 1;
     }
 
     .carousel-controls {
-        order: 2;
-        margin-top: 15px;
+        grid-row: 2;
+        margin-top: 12px;
         padding-top: 0;
         border-top: none;
     }
 
     .project-info {
-        order: 3;
+        grid-row: 3;
         padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .carousel-buttons button {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
     }
 }
