@@ -81,19 +81,16 @@
     <div class="about-values">
 
         <div class="about-value">
-            <span class="about-number">01</span>
             <h3>Strategy</h3>
             <p>Every strong brand starts with a clear idea.</p>
         </div>
 
         <div class="about-value">
-            <span class="about-number">02</span>
             <h3>Clarity</h3>
             <p>We turn complex ideas into clear identities.</p>
         </div>
 
         <div class="about-value">
-            <span class="about-number">03</span>
             <h3>Impact</h3>
             <p>We create brands designed to make a difference.</p>
         </div>
@@ -146,55 +143,85 @@
 
 </section>
 
-        <!-- Projects -->
-      
+       
+<!-- Projects -->
 <section class="projects" id="projects">
     <h2>SELECTED PROJECTS</h2>
 
-    <div class="row g-4 project-grid">
+    <div class="project-carousel" id="projectCarousel">
 
-      
-<!-- Dobro -->
-<div class="col-12 col-md-4">
-    <a href="https://www.nimax.ru/dobro/" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-image">
-            <img src="images/dobro.jpg" alt="Dobro branding project">
-        </div>
-        <div class="project-info">
-            <span>01 / BRAND IDENTITY</span>
-            <h3>Dobro</h3>
-            <p>Brand identity and visual communication for Dobro.</p>
-        </div>
-    </a>
-</div>
+        <!-- Dobro -->
+        <div class="project-slide active">
+            <a href="https://www.nimax.ru/dobro/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
 
+                <div class="project-image">
+                    <img src="images/dobro.jpg" alt="Dobro branding project">
+                </div>
+
+                <div class="project-info">
+                    <span>01 / BRAND IDENTITY</span>
+                    <h3>Dobro</h3>
+                    <p>Brand identity and visual communication for Dobro.</p>
+                    <span class="project-link">VIEW PROJECT ↗</span>
+                </div>
+            </a>
+        </div>
 
         <!-- ZigZag -->
-        <div class="col-12 col-md-4">
-            <a href="https://www.nimax.ru/zigzag/" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-slide">
+            <a href="https://www.nimax.ru/zigzag/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
+
                 <div class="project-image">
                     <img src="images/zigzag.jpg" alt="ZigZag branding project">
                 </div>
+
                 <div class="project-info">
                     <span>02 / BRAND IDENTITY</span>
                     <h3>ZigZag</h3>
                     <p>Branding and website for a sailing club.</p>
+                    <span class="project-link">VIEW PROJECT ↗</span>
                 </div>
             </a>
         </div>
 
         <!-- Softline -->
-        <div class="col-12 col-md-4">
-            <a href="https://www.nimax.ru/softline-computers/" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-slide">
+            <a href="https://www.nimax.ru/softline-computers/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
+
                 <div class="project-image">
                     <img src="images/softline.jpg" alt="Softline Computers branding project">
                 </div>
+
                 <div class="project-info">
                     <span>03 / BRAND IDENTITY</span>
                     <h3>Softline Computers</h3>
                     <p>Brand platform and visual identity for an IT company.</p>
+                    <span class="project-link">VIEW PROJECT ↗</span>
                 </div>
             </a>
+        </div>
+
+        <!-- Carousel controls -->
+        <div class="carousel-controls">
+            <div class="carousel-counter">
+                <span id="currentProject">01</span>
+                <span>/</span>
+                <span>03</span>
+            </div>
+
+            <div class="carousel-buttons">
+                <button id="prevProject" aria-label="Previous project">←</button>
+                <button id="nextProject" aria-label="Next project">→</button>
+            </div>
         </div>
 
     </div>

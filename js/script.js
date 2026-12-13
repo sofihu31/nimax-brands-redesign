@@ -63,3 +63,38 @@ if (menuToggle && mainNavigation) {
         });
     });
 }
+
+// PROJECT CAROUSEL
+
+const projectSlides = document.querySelectorAll(".project-slide");
+const currentProject = document.getElementById("currentProject");
+const prevProject = document.getElementById("prevProject");
+const nextProject = document.getElementById("nextProject");
+
+if (projectSlides.length && currentProject && prevProject && nextProject) {
+
+    let activeProject = 0;
+
+    function showProject(index) {
+        projectSlides.forEach(function (slide) {
+            slide.classList.remove("active");
+        });
+
+        projectSlides[index].classList.add("active");
+
+        currentProject.textContent = String(index + 1).padStart(2, "0");
+    }
+
+    nextProject.addEventListener("click", function () {
+        activeProject = (activeProject + 1) % projectSlides.length;
+        showProject(activeProject);
+    });
+
+    prevProject.addEventListener("click", function () {
+        activeProject = (activeProject - 1 + projectSlides.length)
+            % projectSlides.length;
+        showProject(activeProject);
+    });
+
+    showProject(activeProject);
+}
