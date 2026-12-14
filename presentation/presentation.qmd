@@ -1,4 +1,3 @@
-
 ---
 title: "Nimax Brands"
 subtitle: "BRANDING AGENCY CONCEPT"
@@ -13,9 +12,7 @@ format:
     height: 720
 ---
 
-
 ## 01 — Project overview
-
 
 **Nimax Brands** is a conceptual website for a branding agency, developed as a Web Communication exam project at the University of Milan.
 
@@ -26,7 +23,6 @@ The idea for this project came from my own professional experience: I worked at 
 ---
 
 ## 02 — Project objectives
-
 
 The main objectives were to:
 
@@ -55,11 +51,11 @@ The website uses a minimalist design with a warm, natural colour palette.
 The website is organised into several sections:
 
 1. **Hero** — introduces the agency and its positioning
-2. **About** — presents the agency's values
+2. **About** — presents the agency's values and features a showreel video
 3. **Services** — explains the main areas of expertise
 4. **Projects** — showcases selected branding projects
 5. **Approach** — describes the working process
-6. **Contact** — allows visitors to send a message
+6. **Contact** — presents contact information, an embedded location map and a demonstration contact form
 
 ---
 
@@ -70,8 +66,9 @@ The project was developed using:
 - **HTML5** — semantic structure and website content
 - **CSS3** — layout, styling, typography and responsive design
 - **JavaScript** — interactive website elements
-- **Bootstrap 5.3.8** — responsive grid system and layout utilities
-- **GitHub** — version control and project repository
+- **Bootstrap 5.3.8** — responsive grid system, layout utilities and ScrollSpy navigation
+- **Git** — version control
+- **GitHub** — project repository
 - **GitHub Pages** — website publishing and hosting
 
 ---
@@ -88,20 +85,24 @@ Responsive techniques include:
 - Adjusted typography and spacing
 - Mobile navigation menu
 - Adapted project carousel controls
-
+- Responsive presentation of images, video and other content
 
 ---
 
 ## 07 — JavaScript functionality
 
-JavaScript was used to introduce interactive elements:
+JavaScript and Bootstrap functionality were used to introduce interactive elements:
 
 - **Mobile menu:** opens and closes the navigation menu
+- **ScrollSpy navigation:** highlights the active navigation link depending on the current scroll position
 - **Back to Top:** smoothly returns the visitor to the top of the page
 - **Contact form:** validates required fields and displays a confirmation message
 - **Project carousel:** allows visitors to browse selected projects
+- **Cookie banner:** provides Accept and Decline options and stores the user's choice in localStorage
 
 The contact form is a front-end demonstration and does not send messages to a real server.
+
+The cookie banner demonstrates a consent interface but does not implement a full cookie management or tracking system.
 
 ---
 
@@ -113,9 +114,9 @@ The project was developed through several stages:
 2. Creating the HTML layout
 3. Developing the visual design with CSS
 4. Integrating Bootstrap
-5. Adding JavaScript functionality
-6. Adapting the website for mobile devices
-7. Testing the HTML and CSS with W3C validators
+5. Adding JavaScript functionality and interactive elements
+6. Implementing responsive layouts for mobile devices
+7. Testing the website and checking HTML and CSS validity with W3C validators
 8. Publishing the project through GitHub Pages
 
 ---
@@ -126,22 +127,24 @@ Possible improvements include:
 
 - Adding a real contact form connected to a backend service
 - Improving search engine optimisation (SEO)
-- Adding a cookie consent mechanism if analytics or other non-essential cookies are introduced
+- Implementing full cookie consent management if analytics or other non-essential cookies are introduced
 - Developing dedicated pages for individual projects
-- Connecting social media platforms such as Instagram and LinkedIn
+- Connecting additional social media platforms
 - Adding analytics to understand visitor behaviour
 
 ---
 
 ## 10 — Lessons learnt
 
-
 The most challenging part was understanding how HTML, CSS and JavaScript work together, and figuring out where to make changes in the code.
 
-I learned how to navigate VS Code, manage project files, use GitHub and GitHub Pages, edit HTML and CSS, and understand the basics of JavaScript.
+I learned how to navigate VS Code, manage project files, use Git and GitHub Pages, edit HTML and CSS, and understand the basics of JavaScript and Bootstrap.
+
+I also gained practical experience in responsive design, website testing and implementing interactive elements.
 
 I’m proud that I managed to build a working website on my own, fix problems along the way, and test the result on different devices.
 
+---
 
 ## 11 — AI acknowledgement
 
@@ -155,6 +158,7 @@ ChatGPT helped the development process in several ways:
 
 AI was used as a support tool to help me understand web development concepts and explore possible solutions during the project.
 
+---
 
 ## 12 — Final thoughts
 
@@ -165,4 +169,3 @@ Throughout this project, I explored how design, content and technology come toge
 **This project was not only about building a website, but also about learning how to bring an idea to life through web technologies.**
 
 Thank you!
-
