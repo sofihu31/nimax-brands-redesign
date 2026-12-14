@@ -116,3 +116,25 @@ if (showreel) {
         }
     });
 }
+// COOKIE BANNER
+
+const cookieBanner = document.getElementById("cookieBanner");
+const acceptCookies = document.getElementById("acceptCookies");
+const declineCookies = document.getElementById("declineCookies");
+
+// Check saved cookie choice
+if (localStorage.getItem("cookieChoice")) {
+    cookieBanner.style.display = "none";
+}
+
+// Accept cookies
+acceptCookies.addEventListener("click", function () {
+    localStorage.setItem("cookieChoice", "accepted");
+    cookieBanner.style.display = "none";
+});
+
+// Decline cookies
+declineCookies.addEventListener("click", function () {
+    localStorage.setItem("cookieChoice", "declined");
+    cookieBanner.style.display = "none";
+});
