@@ -89,7 +89,6 @@ AI tools were used as a learning and productivity aid during the creation of thi
 - **HTML development:** Explaining semantic HTML, reviewing the page structure.
 - **CSS development:** Assisting with typography, responsive layouts, and mobile-specific adjustments.
 - **JavaScript assistance:** Explaining interactive functionality, including the mobile navigation menu, project carousel, contact form, cookie banner and back-to-top button.
-- **Bootstrap integration:** Assisting with the implementation of the responsive grid system and ScrollSpy navigation.
 - **Responsive design:** Suggesting CSS media queries and helping resolve layout issues on smaller screens.
 
 ## Author
