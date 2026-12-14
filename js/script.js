@@ -98,3 +98,21 @@ if (projectSlides.length && currentProject && prevProject && nextProject) {
 
     showProject(activeProject);
 }
+// About showreel: play only from 13 to 23 seconds
+
+const showreel = document.querySelector(".about-video video");
+
+if (showreel) {
+    showreel.addEventListener("loadedmetadata", () => {
+        showreel.currentTime = 13;
+        showreel.play().catch(error => {
+            console.log("Autoplay was blocked:", error);
+        });
+    });
+
+    showreel.addEventListener("timeupdate", () => {
+        if (showreel.currentTime >= 23) {
+            showreel.currentTime = 13;
+        }
+    });
+}

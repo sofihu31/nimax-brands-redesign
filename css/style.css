@@ -75,7 +75,7 @@ a {
 
 .hero {
     position: relative;
-    min-height: 620px;
+    min-height: 100vh;
     padding: 80px 7%;
     display: flex;
     align-items: center;
@@ -586,7 +586,7 @@ a {
     .services h2 {
         font-size: 38px;
         letter-spacing: -1.5px;
-        margin-bottom: 30px;
+        margin-bottom: 45px;
     }
 
 
@@ -946,4 +946,180 @@ a {
         height: 34px;
         font-size: 17px;
     }
+}
+/* contact map */
+
+.contact-map {
+    margin-top: 70px;
+    max-width: 100%;
+}
+
+.contact-map h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.contact-map p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
+/* about video */
+
+.about-video {
+    width: 100%;
+    max-width: 1100px;
+    margin: 60px auto 0;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.about-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* Services — redesigned cards */
+
+.services .service-card {
+    position: relative;
+    height: 100%;
+    min-height: 270px;
+    padding: 38px 32px;
+    background: #DCE5D8;
+    border: 1px solid #DCE5D8;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.services .service-number {
+    display: none;
+}
+
+.services .service-card h3 {
+    font-size: 25px;
+    margin-bottom: 22px;
+    color: #242B29;
+}
+
+.services .service-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #526F5D;
+    max-width: 290px;
+}
+
+.services .service-card:hover {
+    background: #526F5D;
+    border-color: #526F5D;
+    transform: translateY(-7px);
+}
+
+.services .service-card:hover h3,
+.services .service-card:hover p,
+.services .service-card:hover::after {
+    color: #F3F0E9;
+}
+/* Footer social icons */
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    margin-bottom: 30px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-socials img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-4px);
+    opacity: 0.7;
+}
+
+.footer {
+    text-align: center;
+}
+
+@media (max-width: 576px) {
+    .footer-socials {
+        gap: 30px;
+    }
+}
+/* Approach redesign */
+
+.approach-grid {
+    margin-top: 45px;
+}
+
+.approach-item {
+    position: relative;
+    min-height: 220px;
+    padding: 45px 20px 30px 0;
+    border-top: 1px solid #A6B5A3;
+    transition: transform 0.3s ease;
+}
+
+.approach-marker {
+    display: none;
+}
+
+.approach-item h3 {
+    font-size: 32px;
+    margin-bottom: 18px;
+    color: #242B29;
+}
+
+.approach-item p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #68716B;
+    max-width: 290px;
+}
+
+.approach-item:hover {
+    transform: translateY(-6px);
+}
+
+
+@media (max-width: 576px) {
+    .approach-item {
+        min-height: auto;
+        padding-bottom: 35px;
+    }
+
+    .approach-item h3 {
+        font-size: 27px;
+    }
+}
+.approach-bottom {
+    margin-top: 65px;
+    padding-top: 25px;
+}
+
+.approach-bottom p {
+    font-size: clamp(24px, 2.5vw, 34px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #526F5D;
+    margin: 0;
 }
