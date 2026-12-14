@@ -30,11 +30,11 @@ The idea for this project came from my own professional experience: I worked at 
 
 The main objectives were to:
 
-- Create a modern and professional agency website.
-- Present the agency's services and selected projects.
-- Develop a clear and consistent visual identity.
-- Provide an intuitive user experience.
-- Make the website accessible across desktop and mobile devices.
+- Create a modern and professional agency website
+- Present the agency's services and selected projects
+- Develop a clear and consistent visual identity
+- Provide an intuitive user experience
+- Make the website accessible across desktop and mobile devices
 
 ---
 
@@ -42,11 +42,11 @@ The main objectives were to:
 
 The website uses a minimalist design with a warm, natural colour palette.
 
-- Beige backgrounds create a calm visual environment.
-- Dark charcoal provides contrast and readability.
-- Muted green adds a distinctive visual accent.
-- Large typography creates a strong visual hierarchy.
-- Generous spacing makes the content easier to navigate.
+- Beige backgrounds create a calm visual environment
+- Dark charcoal provides contrast and readability
+- Muted green adds a distinctive visual accent
+- Large typography creates a strong visual hierarchy
+- Generous spacing makes the content easier to navigate
 
 ---
 
@@ -54,12 +54,12 @@ The website uses a minimalist design with a warm, natural colour palette.
 
 The website is organised into several sections:
 
-1. **Hero** — introduces the agency and its positioning.
-2. **About** — presents the agency's values.
-3. **Services** — explains the main areas of expertise.
-4. **Projects** — showcases selected branding projects.
-5. **Approach** — describes the working process.
-6. **Contact** — allows visitors to send a message.
+1. **Hero** — introduces the agency and its positioning
+2. **About** — presents the agency's values
+3. **Services** — explains the main areas of expertise
+4. **Projects** — showcases selected branding projects
+5. **Approach** — describes the working process
+6. **Contact** — allows visitors to send a message
 
 ---
 
@@ -67,12 +67,12 @@ The website is organised into several sections:
 
 The project was developed using:
 
-- **HTML5** — semantic structure and website content.
-- **CSS3** — layout, styling, typography and responsive design.
-- **JavaScript** — interactive website elements.
-- **Bootstrap 5.3.8** — responsive grid system and layout utilities.
-- **GitHub** — version control and project repository.
-- **GitHub Pages** — website publishing and hosting.
+- **HTML5** — semantic structure and website content
+- **CSS3** — layout, styling, typography and responsive design
+- **JavaScript** — interactive website elements
+- **Bootstrap 5.3.8** — responsive grid system and layout utilities
+- **GitHub** — version control and project repository
+- **GitHub Pages** — website publishing and hosting
 
 ---
 
@@ -82,12 +82,12 @@ The website was designed for both desktop and mobile screens.
 
 Responsive techniques include:
 
-- CSS media queries.
-- Flexible layouts.
-- Bootstrap grid classes.
-- Adjusted typography and spacing.
-- Mobile navigation menu.
-- Adapted project carousel controls.
+- CSS media queries
+- Flexible layouts
+- Bootstrap grid classes
+- Adjusted typography and spacing
+- Mobile navigation menu
+- Adapted project carousel controls
 
 
 ---
@@ -96,10 +96,10 @@ Responsive techniques include:
 
 JavaScript was used to introduce interactive elements:
 
-- **Mobile menu:** opens and closes the navigation menu.
-- **Back to Top:** smoothly returns the visitor to the top of the page.
-- **Contact form:** validates required fields and displays a confirmation message.
-- **Project carousel:** allows visitors to browse selected projects.
+- **Mobile menu:** opens and closes the navigation menu
+- **Back to Top:** smoothly returns the visitor to the top of the page
+- **Contact form:** validates required fields and displays a confirmation message
+- **Project carousel:** allows visitors to browse selected projects
 
 The contact form is a front-end demonstration and does not send messages to a real server.
 
@@ -109,14 +109,14 @@ The contact form is a front-end demonstration and does not send messages to a re
 
 The project was developed through several stages:
 
-1. Planning the website structure.
-2. Creating the HTML layout.
-3. Developing the visual design with CSS.
-4. Integrating Bootstrap.
-5. Adding JavaScript functionality.
-6. Adapting the website for mobile devices.
-7. Testing the HTML and CSS with W3C validators.
-8. Publishing the project through GitHub Pages.
+1. Planning the website structure
+2. Creating the HTML layout
+3. Developing the visual design with CSS
+4. Integrating Bootstrap
+5. Adding JavaScript functionality
+6. Adapting the website for mobile devices
+7. Testing the HTML and CSS with W3C validators
+8. Publishing the project through GitHub Pages
 
 ---
 
@@ -124,12 +124,12 @@ The project was developed through several stages:
 
 Possible improvements include:
 
-- Adding a real contact form connected to a backend service.
-- Improving search engine optimisation (SEO).
-- Adding a cookie consent mechanism if analytics or other non-essential cookies are introduced.
-- Developing dedicated pages for individual projects.
-- Connecting social media platforms such as Instagram and LinkedIn.
-- Adding analytics to understand visitor behaviour.
+- Adding a real contact form connected to a backend service
+- Improving search engine optimisation (SEO)
+- Adding a cookie consent mechanism if analytics or other non-essential cookies are introduced
+- Developing dedicated pages for individual projects
+- Connecting social media platforms such as Instagram and LinkedIn
+- Adding analytics to understand visitor behaviour
 
 ---
 
@@ -147,11 +147,11 @@ I’m proud that I managed to build a working website on my own, fix problems al
 
 ChatGPT helped the development process in several ways:
 
-- Explaining HTML, CSS and JavaScript concepts.
-- Brainstorming design and content ideas.
-- Providing guidance on website structure and functionality.
-- Discussing responsive design principles.
-- Proofreading project documentation.
+- Understanding HTML structure and CSS styling
+- Learning basic JavaScript and website interactivity
+- Troubleshooting issues with the mobile menu and project carousel
+- Improving the responsive layout for desktop and mobile devices
+- Understanding Git, GitHub and GitHub Pages
 
 AI was used as a support tool to help me understand web development concepts and explore possible solutions during the project.
 
