@@ -135,13 +135,12 @@ Possible improvements include:
 
 ## 10 — Lessons learnt
 
-This project helped me develop practical skills in:
 
-- HTML and CSS structure.
-- Responsive web design.
-- JavaScript fundamentals.
-- Bootstrap and GitHub workflows.
-- Website testing and deployment.
+The most challenging part was understanding how HTML, CSS and JavaScript work together, and figuring out where to make changes in the code.
+
+I learned how to navigate VS Code, manage project files, use GitHub and GitHub Pages, edit HTML and CSS, and understand the basics of JavaScript.
+
+I’m proud that I managed to build a working website on my own, fix problems along the way, and test the result on different devices.
 
 
 ## 11 — AI acknowledgement
